@@ -1,0 +1,66 @@
+html, body, #main {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: inherit;
+}
+
+h1, h2, h3, h4, h5, h6, p, figure {
+    margin: 0;
+}
+
+body, input, textarea, select, button {
+    font-size: 12px;
+    font-family: sans-serif;
+}
+
+body {
+    --token-a9f688eb-778b-4a71-929e-ebf8a014b4cf: rgb(48, 48, 48);
+    --token-54672876-03f0-4dca-8fdb-32c421a5c4d1: rgb(94, 103, 230);
+    --token-861b2ae9-dee3-4143-a255-6faa9a39d943: rgb(255, 255, 255);
+    --token-4795dafb-4261-43d3-aa0c-b3831681376e: rgb(255, 255, 255);
+    --token-a228d207-519c-4c30-ace3-fe8c17413ec0: rgb(218, 218, 218);
+    --token-7d1fd828-621c-47fc-b270-6f2c2fff9ca2: rgb(143, 143, 143);
+    --token-63c1aa9b-b60d-46e8-b1c7-6d9c05a923bd: rgb(255, 34, 68);
+    --token-dd08076e-6859-4f97-84b7-c05dcc1e773f: rgba(255, 255, 255, 0.9);
+    --token-621c2752-e263-492f-8440-f4105a55d3f1: rgb(218, 218, 218);
+    --token-4baed98b-3751-4e60-b570-600a506f091e: rgb(11, 222, 102);
+    --token-cb6b9558-1df0-4f97-98cb-2fe80cc3b90c: rgb(245, 245, 245);
+    --token-37ca97ef-81c7-4731-ba05-2bafe1f2a4f5: rgb(0, 0, 0);
+    --token-1e4a4a22-afd8-42f6-ae69-95001aaf48ae: rgb(143, 143, 143);
+    --token-a3859f8f-41d4-4be1-a56e-27b66efaa3e1: rgba(255, 255, 255, 0);
+    --token-ffb0ff11-cab3-40ad-af6c-69f4ede46c1e: rgb(0, 0, 0);
+    --token-39a5a1be-d79a-43ee-a7a4-d32ef142beed: rgb(255, 255, 255);
+    @supports (color: color(display-p3 1 1 1)) {
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        --token-a9f688eb-778b-4a71-929e-ebf8a014b4cf: rgb(255, 255, 255);
+        --token-54672876-03f0-4dca-8fdb-32c421a5c4d1: rgb(208, 255, 113);
+        --token-861b2ae9-dee3-4143-a255-6faa9a39d943: rgb(48, 48, 48);
+        --token-4795dafb-4261-43d3-aa0c-b3831681376e: rgb(26, 26, 27);
+        --token-a228d207-519c-4c30-ace3-fe8c17413ec0: rgb(92, 92, 92);
+        --token-7d1fd828-621c-47fc-b270-6f2c2fff9ca2: rgb(181, 181, 181);
+        --token-dd08076e-6859-4f97-84b7-c05dcc1e773f: rgba(15, 15, 15, 0.9);
+        --token-621c2752-e263-492f-8440-f4105a55d3f1: rgb(15, 15, 15);
+        --token-cb6b9558-1df0-4f97-98cb-2fe80cc3b90c: rgb(51, 51, 51);
+        --token-37ca97ef-81c7-4731-ba05-2bafe1f2a4f5: rgb(227, 175, 32);
+        --token-1e4a4a22-afd8-42f6-ae69-95001aaf48ae: rgb(212, 212, 212);
+        --token-a3859f8f-41d4-4be1-a56e-27b66efaa3e1: rgb(15, 15, 15);
+        @supports (color: color(display-p3 1 1 1)) {
+        }
+    }
+}
+
+</style>
